@@ -1,16 +1,23 @@
-mineral = input ('what mineral do you have? ')
-if mineral == ('diamond'):
+mineral = input('what mineral do you have? ')
+if mineral == 'diamond':
     print('the hardness is 10')
-elif mineral == ['corundum' or 'ruby' or 'sapphire' or 'moissanite']:
-   print('the hardness is 9')
-elif mineral == ['alexandrite' or 'spinel' or 'aquamarine' or 'galaxite']:
+elif mineral in ['corundum', 'ruby', 'sapphire', 'moissanite']:
+    print('the hardness is 9')
+elif mineral in ['alexandrite', 'spinel', 'aquamarine', 'galaxite']:
     print('the hardness is 8')
-elif mineral == ['amethyst' or 'citrine' or 'garnet' or 'zircon' or 'chalcedony' or 'jasper']:
+elif mineral in ['amethyst', 'citrine', 'garnet', 'zircon', 'chalcedony', 'jasper']:
     print('the hardness is 7')   
-elif mineral == ['sugilite' or 'hematite' or 'opal']:
+elif mineral in ['sugilite', 'hematite', 'opal']:
     print('the hardness is 6')
-elif mineral == ['']
-    
+elif mineral in ['modavite', 'diopside', 'lapis lazuli', 'turquoise', 'mesolite', 'kyanite']:
+    print('the hardness is 5')
+elif mineral in ['flourite', 'ammonite', 'purpurite', 'malachite', 'anhydrite', 'coral']:
+    print('the hardness is 4')
+elif mineral in ['calite', 'celestine', 'coral', 'bearl', 'jet']:
+    print('the hardness is 3')
+elif mineral in ['lizardite', 'cryolite', 'silver', 'gold', 'gaylussite', 'chalcoocolite', 'muscovite', 'amber', 'gypsum']:
+    print('the hardness is 2')
+elif mineral in ['realgar', 'palygorskite', 'talc', 'sulphur', 'melonite']:
+    print('the hardness is 1')
 else:
     print('this mineral is not in the database try again')
-    
