@@ -1,0 +1,16 @@
+mineral = input ('what mineral do you have? ')
+if mineral == ('diamond'):
+    print('the hardness is 10')
+elif mineral == ['corundum' or 'ruby' or 'sapphire' or 'moissanite']:
+   print('the hardness is 9')
+elif mineral == ['alexandrite' or 'spinel' or 'aquamarine' or 'galaxite']:
+    print('the hardness is 8')
+elif mineral == ['amethyst' or 'citrine' or 'garnet' or 'zircon' or 'chalcedony' or 'jasper']:
+    print('the hardness is 7')   
+elif mineral == ['sugilite' or 'hematite' or 'opal']:
+    print('the hardness is 6')
+elif mineral == ['']
+    
+else:
+    print('this mineral is not in the database try again')
+    
